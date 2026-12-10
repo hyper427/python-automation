@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>市場レポート (2026-12-10)</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card-bg: #161b22;
+    --text: #c9d1d9;
+    --muted: #8b949e;
+    --green: #3fb950;
+    --red: #f85149;
+    --border: #30363d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 16px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 24px;
+  }
+  .section {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 0 auto 20px;
+    max-width: 960px;
+  }
+  .section h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  .grid {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .ticker {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 12px;
+  }
+  .ticker .name {
+    flex: 2 1 auto;
+    min-width: 0;
+    font-weight: 600;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ticker .price {
+    flex: 1 0 auto;
+    width: 100px;
+    text-align: right;
+    font-weight: 700;
+  }
+  .ticker .change {
+    flex: 1 0 auto;
+    width: 90px;
+    text-align: right;
+    font-size: 0.9rem;
+  }
+  .change.up { color: var(--green); }
+  .change.down { color: var(--red); }
+  .change.flat { color: var(--muted); }
+
+  .section.index .ticker {
+    padding: 10px 14px;
+  }
+  .section.index .ticker .price {
+    font-size: 1.6rem;
+    width: 140px;
+  }
+  .section.index .ticker .name {
+    font-size: 1.1rem;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 8px; }
+    .ticker { gap: 4px; padding: 6px 8px; font-size: 0.85rem; }
+    .ticker .price { width: 80px; }
+    .ticker .change { width: 72px; font-size: 0.8rem; }
+    .section.index .ticker .price { font-size: 1.2rem; width: 100px; }
+  }
+</style>
+</head>
+<body>
+  <h1>市場レポート (2026-12-10)</h1>
+  <section class="section index">
+    <h2>📊 指数サマリー</h2>
+    <div class="grid">
+      <div class="ticker">
+        <span class="name">日経平均株価</span>
+        <span class="price">59,814.04</span>
+        <span class="change up">▲ +0.77%</span>
+        <span class="change up">▲ +459.05</span>
+      </div>
+      <div class="ticker">
+        <span class="name">NASDAQ総合指数</span>
+        <span class="price">24,063.38</span>
+        <span class="change up">▲ +0.16%</span>
+        <span class="change up">▲ +37.28</span>
+      </div>
+      <div class="ticker">
+        <span class="name">NYダウ</span>
+        <span class="price">50,735.17</span>
+        <span class="change down">▼ -0.01%</span>
+        <span class="change down">▼ -3.63</span>
+      </div>
+      <div class="ticker">
+        <span class="name">S&amp;P500</span>
+        <span class="price">7,258.07</span>
+        <span class="change up">▲ +0.01%</span>
+        <span class="change up">▲ +0.99</span>
+      </div>
+      <div class="ticker">
+        <span class="name">SOX指数(フィラデルフィア半導体)</span>
+        <span class="price">9,228.15</span>
+        <span class="change up">▲ +3.29%</span>
+        <span class="change up">▲ +294.32</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2>🇯🇵 日本株</h2>
+    <div class="grid">
+      <div class="ticker">
+        <span class="name">三菱重工業</span>
+        <span class="price">3,071.00</span>
+        <span class="change up">▲ +1.32%</span>
+        <span class="change up">▲ +40.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ノーリツ鋼機</span>
+        <span class="price">1,829.00</span>
+        <span class="change up">▲ +0.77%</span>
+        <span class="change up">▲ +14.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">スリー・ディー・マトリックス</span>
+        <span class="price">312.00</span>
+        <span class="change up">▲ +2.97%</span>
+        <span class="change up">▲ +9.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ウインテスト</span>
+        <span class="price">108.00</span>
+        <span class="change up">▲ +1.89%</span>
+        <span class="change up">▲ +2.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ウエストホールディングス</span>
+        <span class="price">1,711.00</span>
+        <span class="change up">▲ +2.33%</span>
+        <span class="change up">▲ +39.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">WHY HOW DO</span>
+        <span class="price">44.00</span>
+        <span class="change up">▲ +2.33%</span>
+        <span class="change up">▲ +1.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">環境フレンドリー</span>
+        <span class="price">37.00</span>
+        <span class="change up">▲ +2.78%</span>
+        <span class="change up">▲ +1.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">キタハマキャピタル</span>
+        <span class="price">12.00</span>
+        <span class="change up">▲ +9.09%</span>
+        <span class="change up">▲ +1.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ジェリービーンズ</span>
+        <span class="price">36.00</span>
+        <span class="change down">▼ -5.26%</span>
+        <span class="change down">▼ -2.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">REVOLUTION</span>
+        <span class="price">14.00</span>
+        <span class="change down">▼ -6.67%</span>
+        <span class="change down">▼ -1.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">JX金属</span>
+        <span class="price">2,012.50</span>
+        <span class="change up">▲ +1.26%</span>
+        <span class="change up">▲ +25.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">川崎重工業</span>
+        <span class="price">1,817.50</span>
+        <span class="change up">▲ +0.94%</span>
+        <span class="change up">▲ +17.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">淀川製鋼所</span>
+        <span class="price">1,434.00</span>
+        <span class="change up">▲ +0.21%</span>
+        <span class="change up">▲ +3.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">フジクラ</span>
+        <span class="price">2,390.00</span>
+        <span class="change up">▲ +0.17%</span>
+        <span class="change up">▲ +4.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">キオクシアHD</span>
+        <span class="price">9,526.00</span>
+        <span class="change up">▲ +1.59%</span>
+        <span class="change up">▲ +149.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">イオン</span>
+        <span class="price">1,114.00</span>
+        <span class="change down">▼ -0.71%</span>
+        <span class="change down">▼ -8.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">OLC</span>
+        <span class="price">3,746.00</span>
+        <span class="change up">▲ +3.14%</span>
+        <span class="change up">▲ +114.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ソニーFG</span>
+        <span class="price">142.30</span>
+        <span class="change down">▼ -0.63%</span>
+        <span class="change down">▼ -0.90</span>
+      </div>
+      <div class="ticker">
+        <span class="name">キムラタン</span>
+        <span class="price">22.00</span>
+        <span class="change flat">→ +0.00%</span>
+        <span class="change flat">→ +0.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">FPG</span>
+        <span class="price">1,359.00</span>
+        <span class="change down">▼ -0.15%</span>
+        <span class="change down">▼ -2.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">日本たばこ産業</span>
+        <span class="price">6,090.00</span>
+        <span class="change down">▼ -0.60%</span>
+        <span class="change down">▼ -37.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">日本製鉄</span>
+        <span class="price">684.20</span>
+        <span class="change down">▼ -0.58%</span>
+        <span class="change down">▼ -4.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">メタプラネット</span>
+        <span class="price">143.00</span>
+        <span class="change up">▲ +6.72%</span>
+        <span class="change up">▲ +9.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">楽天銀行</span>
+        <span class="price">3,738.00</span>
+        <span class="change up">▲ +2.78%</span>
+        <span class="change up">▲ +101.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">楽天グループ</span>
+        <span class="price">550.50</span>
+        <span class="change up">▲ +1.64%</span>
+        <span class="change up">▲ +8.90</span>
+      </div>
+      <div class="ticker">
+        <span class="name">信越化学工業</span>
+        <span class="price">5,720.00</span>
+        <span class="change down">▼ -0.50%</span>
+        <span class="change down">▼ -29.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">花王</span>
+        <span class="price">4,222.00</span>
+        <span class="change up">▲ +0.14%</span>
+        <span class="change up">▲ +6.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">武田薬品工業</span>
+        <span class="price">7,207.00</span>
+        <span class="change down">▼ -0.24%</span>
+        <span class="change down">▼ -17.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アステラス製薬</span>
+        <span class="price">2,843.50</span>
+        <span class="change down">▼ -1.80%</span>
+        <span class="change down">▼ -52.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">第一三共</span>
+        <span class="price">3,022.00</span>
+        <span class="change down">▼ -0.26%</span>
+        <span class="change down">▼ -8.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">リクルートホールディングス</span>
+        <span class="price">17,715.00</span>
+        <span class="change up">▲ +0.17%</span>
+        <span class="change up">▲ +30.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">日立製作所</span>
+        <span class="price">5,593.00</span>
+        <span class="change up">▲ +0.56%</span>
+        <span class="change up">▲ +31.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ソニーグループ</span>
+        <span class="price">4,118.00</span>
+        <span class="change down">▼ -1.95%</span>
+        <span class="change down">▼ -82.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">キーエンス</span>
+        <span class="price">15,355.00</span>
+        <span class="change up">▲ +0.69%</span>
+        <span class="change up">▲ +105.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ファナック</span>
+        <span class="price">5,628.00</span>
+        <span class="change up">▲ +0.11%</span>
+        <span class="change up">▲ +6.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">村田製作所</span>
+        <span class="price">5,449.00</span>
+        <span class="change up">▲ +1.06%</span>
+        <span class="change up">▲ +57.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">トヨタ自動車</span>
+        <span class="price">3,373.00</span>
+        <span class="change up">▲ +0.15%</span>
+        <span class="change up">▲ +5.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">本田技研工業</span>
+        <span class="price">1,824.50</span>
+        <span class="change down">▼ -1.00%</span>
+        <span class="change down">▼ -18.50</span>
+      </div>
+      <div class="ticker">
+        <span class="name">キヤノン</span>
+        <span class="price">5,061.00</span>
+        <span class="change up">▲ +0.18%</span>
+        <span class="change up">▲ +9.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">任天堂</span>
+        <span class="price">9,042.00</span>
+        <span class="change up">▲ +1.53%</span>
+        <span class="change up">▲ +136.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">三井物産</span>
+        <span class="price">4,665.00</span>
+        <span class="change up">▲ +0.34%</span>
+        <span class="change up">▲ +16.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">三菱商事</span>
+        <span class="price">5,282.00</span>
+        <span class="change up">▲ +0.61%</span>
+        <span class="change up">▲ +32.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">三菱UFJフィナンシャル・グループ</span>
+        <span class="price">3,184.00</span>
+        <span class="change up">▲ +0.54%</span>
+        <span class="change up">▲ +17.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">三井住友フィナンシャルグループ</span>
+        <span class="price">3,055.00</span>
+        <span class="change up">▲ +0.46%</span>
+        <span class="change up">▲ +14.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">みずほフィナンシャルグループ</span>
+        <span class="price">7,721.00</span>
+        <span class="change up">▲ +0.80%</span>
+        <span class="change up">▲ +61.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">東京海上ホールディングス</span>
+        <span class="price">591.10</span>
+        <span class="change up">▲ +0.31%</span>
+        <span class="change up">▲ +1.80</span>
+      </div>
+      <div class="ticker">
+        <span class="name">三菱地所</span>
+        <span class="price">4,044.00</span>
+        <span class="change up">▲ +2.02%</span>
+        <span class="change up">▲ +80.00</span>
+      </div>
+      <div class="ticker">
+        <span class="name">日本電信電話</span>
+        <span class="price">174.90</span>
+        <span class="change down">▼ -0.46%</span>
+        <span class="change down">▼ -0.80</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ソフトバンクグループ</span>
+        <span class="price">3,458.00</span>
+        <span class="change up">▲ +4.79%</span>
+        <span class="change up">▲ +158.00</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2>🇺🇸 米国株</h2>
+    <div class="grid">
+      <div class="ticker">
+        <span class="name">テスラ</span>
+        <span class="price">349.02</span>
+        <span class="change down">▼ -4.30%</span>
+        <span class="change down">▼ -15.68</span>
+      </div>
+      <div class="ticker">
+        <span class="name">コインベース</span>
+        <span class="price">107.39</span>
+        <span class="change up">▲ +8.84%</span>
+        <span class="change up">▲ +8.72</span>
+      </div>
+      <div class="ticker">
+        <span class="name">iシェアーズ米国国債20年</span>
+        <span class="price">81.07</span>
+        <span class="change up">▲ +0.86%</span>
+        <span class="change up">▲ +0.69</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ロビンフッド</span>
+        <span class="price">74.35</span>
+        <span class="change up">▲ +7.16%</span>
+        <span class="change up">▲ +4.97</span>
+      </div>
+      <div class="ticker">
+        <span class="name">クアンタムスケープ</span>
+        <span class="price">2.92</span>
+        <span class="change up">▲ +2.46%</span>
+        <span class="change up">▲ +0.07</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ライオットプラットフォームズ</span>
+        <span class="price">18.88</span>
+        <span class="change up">▲ +10.09%</span>
+        <span class="change up">▲ +1.73</span>
+      </div>
+      <div class="ticker">
+        <span class="name">マラホールディングス</span>
+        <span class="price">5.52</span>
+        <span class="change up">▲ +16.58%</span>
+        <span class="change up">▲ +0.79</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アルトリア</span>
+        <span class="price">78.56</span>
+        <span class="change down">▼ -0.49%</span>
+        <span class="change down">▼ -0.39</span>
+      </div>
+      <div class="ticker">
+        <span class="name">コアウィーブ</span>
+        <span class="price">46.94</span>
+        <span class="change up">▲ +4.61%</span>
+        <span class="change up">▲ +2.07</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ストラテジー</span>
+        <span class="price">70.10</span>
+        <span class="change up">▲ +8.85%</span>
+        <span class="change up">▲ +5.70</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ネビウスグループ</span>
+        <span class="price">100.11</span>
+        <span class="change up">▲ +8.19%</span>
+        <span class="change up">▲ +7.58</span>
+      </div>
+      <div class="ticker">
+        <span class="name">オンダスインク</span>
+        <span class="price">4.12</span>
+        <span class="change up">▲ +4.30%</span>
+        <span class="change up">▲ +0.17</span>
+      </div>
+      <div class="ticker">
+        <span class="name">イノデータ</span>
+        <span class="price">31.80</span>
+        <span class="change up">▲ +5.26%</span>
+        <span class="change up">▲ +1.59</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ビットマインイマージョン</span>
+        <span class="price">12.50</span>
+        <span class="change up">▲ +7.30%</span>
+        <span class="change up">▲ +0.85</span>
+      </div>
+      <div class="ticker">
+        <span class="name">エヌビディア</span>
+        <span class="price">132.82</span>
+        <span class="change up">▲ +2.28%</span>
+        <span class="change up">▲ +2.96</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アメリカンスーパーコンダクター</span>
+        <span class="price">25.41</span>
+        <span class="change up">▲ +3.84%</span>
+        <span class="change up">▲ +0.94</span>
+      </div>
+      <div class="ticker">
+        <span class="name">インディセミコンダクタ</span>
+        <span class="price">1.71</span>
+        <span class="change up">▲ +12.50%</span>
+        <span class="change up">▲ +0.19</span>
+      </div>
+      <div class="ticker">
+        <span class="name">マイクロン</span>
+        <span class="price">739.08</span>
+        <span class="change up">▲ +11.13%</span>
+        <span class="change up">▲ +74.03</span>
+      </div>
+      <div class="ticker">
+        <span class="name">オクロ</span>
+        <span class="price">19.70</span>
+        <span class="change up">▲ +3.25%</span>
+        <span class="change up">▲ +0.62</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ポエットテクノロジーズ</span>
+        <span class="price">4.05</span>
+        <span class="change up">▲ +6.58%</span>
+        <span class="change up">▲ +0.25</span>
+      </div>
+      <div class="ticker">
+        <span class="name">サンディスク</span>
+        <span class="price">93.42</span>
+        <span class="change up">▲ +4.26%</span>
+        <span class="change up">▲ +3.82</span>
+      </div>
+      <div class="ticker">
+        <span class="name">Zスケーラー</span>
+        <span class="price">275.07</span>
+        <span class="change down">▼ -4.28%</span>
+        <span class="change down">▼ -12.29</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アンフェノール</span>
+        <span class="price">77.32</span>
+        <span class="change up">▲ +0.48%</span>
+        <span class="change up">▲ +0.37</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アプライドオプトエレクトロニクス</span>
+        <span class="price">37.02</span>
+        <span class="change up">▲ +5.10%</span>
+        <span class="change up">▲ +1.79</span>
+      </div>
+      <div class="ticker">
+        <span class="name">バーティブホールディングス</span>
+        <span class="price">185.03</span>
+        <span class="change up">▲ +3.46%</span>
+        <span class="change up">▲ +6.18</span>
+      </div>
+      <div class="ticker">
+        <span class="name">アステラボ</span>
+        <span class="price">192.18</span>
+        <span class="change up">▲ +6.06%</span>
+        <span class="change up">▲ +10.98</span>
+      </div>
+      <div class="ticker">
+        <span class="name">コヒレント</span>
+        <span class="price">240.76</span>
+        <span class="change up">▲ +4.45%</span>
+        <span class="change up">▲ +10.26</span>
+      </div>
+      <div class="ticker">
+        <span class="name">ハイペリオンDeFi</span>
+        <span class="price">2.12</span>
+        <span class="change up">▲ +17.13%</span>
+        <span class="change up">▲ +0.31</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2>💰 仮想通貨</h2>
+    <div class="grid">
+      <div class="ticker">
+        <span class="name">Bitcoin USD</span>
+        <span class="price">48,792.28</span>
+        <span class="change up">▲ +1.17%</span>
+        <span class="change up">▲ +562.49</span>
+      </div>
+      <div class="ticker">
+        <span class="name">Hyperliquid USD</span>
+        <span class="price">62.94</span>
+        <span class="change up">▲ +6.32%</span>
+        <span class="change up">▲ +3.74</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2>💴 為替・コモディティ・金利</h2>
+    <div class="grid">
+      <div class="ticker">
+        <span class="name">USD/JPY</span>
+        <span class="price">160.92</span>
+        <span class="change down">▼ -0.06%</span>
+        <span class="change down">▼ -0.09</span>
+      </div>
+      <div class="ticker">
+        <span class="name">Gold Feb 27</span>
+        <span class="price">3,802.90</span>
+        <span class="change up">▲ +0.03%</span>
+        <span class="change up">▲ +1.10</span>
+      </div>
+      <div class="ticker">
+        <span class="name">10-Year Bond</span>
+        <span class="price">4.94</span>
+        <span class="change down">▼ -50.34%</span>
+        <span class="change down">▼ -5.00</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
